@@ -1,5 +1,11 @@
 # permit-fastmcp
 
+> [!IMPORTANT]
+> **This repository has moved to [permitio/integrations](https://github.com/permitio/integrations/tree/main/permit-fastmcp).** It is archived and gets no
+> more updates. The package is still called `permit-fastmcp`, and new versions are released from the
+> `permit-fastmcp` folder there. Open issues and pull requests in
+> [permitio/integrations](https://github.com/permitio/integrations).
+
 A FastMCP middleware that adds Permit.io authorization to your MCP servers. This middleware intercepts MCP requests and validates them against Permit.io policies before allowing them to proceed.
 
 ## Installation
